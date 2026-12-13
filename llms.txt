@@ -1,0 +1,10 @@
+# SPF Record Generator
+
+Canonical: https://spf-record-generator.pages.dev/
+Source: https://github.com/dat2503/spf-record-generator
+Purpose: Free, browser-only tool to compose one SPF DNS TXT value.
+Inputs: Google Workspace, Microsoft 365, Zoho Mail, validated custom include domains, IPv4 and IPv6 addresses or CIDR ranges, and an all policy.
+Limit: The page does not query DNS or compute the recursive SPF lookup count. Confirm existing records and verify your DNS after publishing.
+Standard: https://www.rfc-editor.org/rfc/rfc7208.html
+Related mail checker: https://tools.valoire.studio/
+Related API: https://api.valoire.studio/ and https://api.valoire.studio/openapi.json
